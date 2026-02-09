@@ -3,3 +3,4 @@ hello again
 Second line in master
 Second line in my_second_branch
 third line in master
+third line in my_second_branch
